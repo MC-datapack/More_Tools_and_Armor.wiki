@@ -1,6 +1,8 @@
 Welcome to the More_Tools_and_Armor wiki!
 
-Materials:
+Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) to see the Recipes.
+
+## Materials:
 1. Wood
 2. [Copper](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Copper)
 3. Stone

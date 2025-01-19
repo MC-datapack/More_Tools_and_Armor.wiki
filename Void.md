@@ -12,7 +12,7 @@
         * 6 End Diamonds
         * 2 Netherite Ingots
         * 1 Elytra
-6. Craft the End Diamond Upgrade Template
+6. Craft the Void Upgrade Template
 7. Put the Upgrade Template into a smithing table
 8. Put any End Dimaond Tool/Armor into the smithing table
 9. Put a Void into the smithing table

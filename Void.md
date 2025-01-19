@@ -14,5 +14,5 @@
         * 1 Elytra
 6. Craft the End Diamond Upgrade Template
 7. Put the Upgrade Template into a smithing table
-8. Put any Deepslate Emerald Tool/Armor into the smithing table
-9. Put a End Diamond into the smithing table
+8. Put any End Dimaond Tool/Armor into the smithing table
+9. Put a Void into the smithing table

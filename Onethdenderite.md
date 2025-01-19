@@ -28,7 +28,7 @@
 11. Mine the Ore with Silk Touch
 12. Craft a Void Ingot ([Void](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Void))
 13. Craft a Onethdenderite Ingot
-14. Craft the Onedthenderite Upgrade Template
+14. Craft the Onethdenderite Upgrade Template
 15. Put the Upgrade Template into a smithing table
 16. Put any Void Tool/Armor into the smithing table
 17. Put a Onethdenderite Ingot into the smithing table

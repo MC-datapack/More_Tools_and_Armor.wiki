@@ -5,7 +5,8 @@
         * If Silk Touch is used: End Dimaond Ore
         * 98% Diamond (Fortune affected)
         * 2% End Diamond (Fortune affected)
-3. Craft the End Diamond Upgrade Template
-3. Put the Upgrade Template into a smithing table
-4. Put any Deepslate Emerald Tool/Armor into the smithing table
-5. Put a End Diamond into the smithing table
+3. Repeat 1 and 2 until you have enough End Diamonds
+4. Craft the End Diamond Upgrade Template
+5. Put the Upgrade Template into a smithing table
+6. Put any Deepslate Emerald Tool/Armor into the smithing table
+7. Put a End Diamond into the smithing table

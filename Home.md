@@ -25,13 +25,13 @@ Sniffer Digging:
 Bat:
 - Bat Wing (10%)
 
-Dessert Well Archeology:
+Dessert Well Archaeology:
 - Ancient Coin (15%)
 
 Budding Amethyst:
 - Budding Amethyst Crystal (100%)
 
-Desert Pyramid Archeology:
+Desert Pyramid Archaeology:
 - Ancient Upgrade Smithing Template (5%)
 
 Desert Pyramid Chests:

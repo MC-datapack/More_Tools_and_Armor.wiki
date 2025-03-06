@@ -21,6 +21,7 @@ Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) to see t
 ## Modified Loot Tables:
 Sniffer Digging:
 - Ancient Honey Bottle (1%)
+
 Bat:
 - Bat Wing (10%)
 

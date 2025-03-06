@@ -17,3 +17,29 @@ Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) to see t
 12. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
 13. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
 14. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)
+
+## Modified Loot Tables:
+Sniffer Digging:
+- Ancient Honey Bottle (1%)
+Bat:
+- Bat Wing (10%)
+Dessert Well Archeology:
+- Ancient Coin (15%)
+Budding Amethyst:
+- Budding Amethyst Crystal (100%)
+Desert Pyramid Archeology:
+- Ancient Upgrade Smithing Template (5%)
+Desert Pyramid Chests:
+- Ancient Upgrade Smithing Template (2.5%)
+Ancient City Chests:
+- Deepslate Emerald Ore (2.5%)
+- Sculk Emerald (5%)
+End City Chests: 
+- End Diamond (3%)
+- End Emerald (5%)
+Treasure Bastion Chests:
+- Blackstone Emerald (5%)
+Other Bastion Chests:
+- Blackstone Emerald (1.25%)
+Bridge Bastion Chests:
+- Blackstone Emerald Ore (10%)

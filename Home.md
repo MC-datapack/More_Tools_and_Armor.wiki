@@ -23,23 +23,32 @@ Sniffer Digging:
 - Ancient Honey Bottle (1%)
 Bat:
 - Bat Wing (10%)
+
 Dessert Well Archeology:
 - Ancient Coin (15%)
+
 Budding Amethyst:
 - Budding Amethyst Crystal (100%)
+
 Desert Pyramid Archeology:
 - Ancient Upgrade Smithing Template (5%)
+
 Desert Pyramid Chests:
 - Ancient Upgrade Smithing Template (2.5%)
+
 Ancient City Chests:
 - Deepslate Emerald Ore (2.5%)
 - Sculk Emerald (5%)
+
 End City Chests: 
 - End Diamond (3%)
 - End Emerald (5%)
+
 Treasure Bastion Chests:
 - Blackstone Emerald (5%)
+
 Other Bastion Chests:
 - Blackstone Emerald (1.25%)
+
 Bridge Bastion Chests:
 - Blackstone Emerald Ore (10%)

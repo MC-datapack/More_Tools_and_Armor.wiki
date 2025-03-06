@@ -1,6 +1,6 @@
 Welcome to the More_Tools_and_Armor wiki!
 
-Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) to see the Recipes.
+Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) / [Roughly Enough Items](https://modrinth.com/mod/rei) to see the Recipes.
 
 ## Materials:
 1. Wood

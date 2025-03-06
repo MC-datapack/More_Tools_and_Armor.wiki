@@ -16,3 +16,4 @@ Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) to see t
 11. [Void](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Void)
 12. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
 13. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
+14. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)

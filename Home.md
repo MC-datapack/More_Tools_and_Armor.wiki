@@ -17,7 +17,6 @@ Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) / [Rough
 12. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
 13. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
 14. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)
-
 15. [Unstable Ores](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Unstable Ores)
 
 ## Modified Loot Tables:

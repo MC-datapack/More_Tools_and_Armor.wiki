@@ -4,20 +4,22 @@ Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) / [Rough
 
 ## Materials:
 1. Wood
-2. [Copper](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Copper)
+2. [Coal](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Coal)
 3. Stone
-4. [Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Emerald)
-5. [Budding Amethyst](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Budding-Amethyst)
-6. Diamond
-7. [Obsidian](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Obsidian)
-8. Netherite
-9. [Deepslate Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Deepslate-Emerald)
-10. [End Diamond](https://github.com/MC-datapack/More_Tools_and_armor/wiki/End-Diamond)
-11. [Void](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Void)
-12. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
-13. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
-14. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)
-15. [Unstable Ores](https://github.com/MC-datapack/More_Tools_and_Armor/wiki/Unstable-Ores)
+4. Copper
+5. [Lapis](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Lapis)
+6. [Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Emerald)
+7. [Budding Amethyst](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Budding-Amethyst)
+8. Diamond
+9. [Obsidian](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Obsidian)
+10. Netherite
+11. [Deepslate Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Deepslate-Emerald)
+12. [End Diamond](https://github.com/MC-datapack/More_Tools_and_armor/wiki/End-Diamond)
+13. [Void](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Void)
+14. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
+15. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
+16. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)
+17. [Unstable Ores](https://github.com/MC-datapack/More_Tools_and_Armor/wiki/Unstable-Ores)
 
 ## Modified Loot Tables:
 Sniffer Digging:

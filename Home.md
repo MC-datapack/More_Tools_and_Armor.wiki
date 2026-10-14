@@ -11,15 +11,16 @@ Please use a mod like [Just Enough Items](https://modrinth.com/mod/jei) / [Rough
 6. [Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Emerald)
 7. [Budding Amethyst](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Budding-Amethyst)
 8. Diamond
-9. [Obsidian](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Obsidian)
-10. Netherite
-11. [Deepslate Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Deepslate-Emerald)
-12. [End Diamond](https://github.com/MC-datapack/More_Tools_and_armor/wiki/End-Diamond)
-13. [Void](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Void)
-14. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
-15. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
-16. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)
-17. [Unstable Ores](https://github.com/MC-datapack/More_Tools_and_Armor/wiki/Unstable-Ores)
+9. [Redstone](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Redstone)
+10. [Obsidian](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Obsidian)
+11. Netherite
+12. [Deepslate Emerald](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Deepslate-Emerald)
+13. [End Diamond](https://github.com/MC-datapack/More_Tools_and_armor/wiki/End-Diamond)
+14. [Void](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Void)
+15. [Onethdenderite](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Onethdenderite)
+16. [Oled](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Oled)
+17. [Ancient](https://github.com/MC-datapack/More_Tools_and_armor/wiki/Ancient)
+18. [Unstable Ores](https://github.com/MC-datapack/More_Tools_and_Armor/wiki/Unstable-Ores)
 
 ## Modified Loot Tables:
 Sniffer Digging:
